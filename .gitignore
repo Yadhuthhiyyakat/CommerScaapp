@@ -1,0 +1,29 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# In .gitignore
+
+# ... (other ignored files)
+
+# Local properties
+#
+# This file contains properties that are specific to your local build environment.
+# It should not be checked into version control.
+/local.properties
+
+# Add this line to ignore the gradle.properties file
+gradle.properties
+
+# End of file
